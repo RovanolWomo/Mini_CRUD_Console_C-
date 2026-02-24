@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GestionUtilisateurs")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+14ea83a6ecf006acb2a89740e459e04125a5aa52")]
 [assembly: System.Reflection.AssemblyProductAttribute("GestionUtilisateurs")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GestionUtilisateurs")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

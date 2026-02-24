@@ -7,9 +7,12 @@ namespace GestionUtilisateurs
     {
         public static void Main(string[] args)
         {
+            // Je crée une instance du service utilisateur pour gérer les opérations
             UserServiceImplement userServiceImplement = new();
+            // Je crée un contrôleur et je lui passe le service
             UserController userController = new(userServiceImplement);
 
+            // Je démarre la boucle principale
             userController.Running = true;
 
             while (userController.Running)
