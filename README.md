@@ -1,4 +1,4 @@
-Voici la suite du fichier `.md` que vous pouvez utiliser :
+VOICI LES ÉTAPES DE PRISE EN MAINS DE NOTRE APPLICATION DE MINI_APP 😁 :
 
 ```markdown
 # 📋 Prérequis
