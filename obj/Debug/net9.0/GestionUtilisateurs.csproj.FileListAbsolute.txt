@@ -1,0 +1,14 @@
+D:\LIPRO\Notes\Supports_C#\GestionUtilisateurs\obj\Debug\net9.0\GestionUtilisateurs.GeneratedMSBuildEditorConfig.editorconfig
+D:\LIPRO\Notes\Supports_C#\GestionUtilisateurs\obj\Debug\net9.0\GestionUtilisateurs.AssemblyInfoInputs.cache
+D:\LIPRO\Notes\Supports_C#\GestionUtilisateurs\obj\Debug\net9.0\GestionUtilisateurs.AssemblyInfo.cs
+D:\LIPRO\Notes\Supports_C#\GestionUtilisateurs\obj\Debug\net9.0\GestionUtilisateurs.csproj.CoreCompileInputs.cache
+D:\LIPRO\Notes\Supports_C#\GestionUtilisateurs\bin\Debug\net9.0\GestionUtilisateurs.exe
+D:\LIPRO\Notes\Supports_C#\GestionUtilisateurs\bin\Debug\net9.0\GestionUtilisateurs.deps.json
+D:\LIPRO\Notes\Supports_C#\GestionUtilisateurs\bin\Debug\net9.0\GestionUtilisateurs.runtimeconfig.json
+D:\LIPRO\Notes\Supports_C#\GestionUtilisateurs\bin\Debug\net9.0\GestionUtilisateurs.dll
+D:\LIPRO\Notes\Supports_C#\GestionUtilisateurs\bin\Debug\net9.0\GestionUtilisateurs.pdb
+D:\LIPRO\Notes\Supports_C#\GestionUtilisateurs\obj\Debug\net9.0\GestionUtilisateurs.dll
+D:\LIPRO\Notes\Supports_C#\GestionUtilisateurs\obj\Debug\net9.0\refint\GestionUtilisateurs.dll
+D:\LIPRO\Notes\Supports_C#\GestionUtilisateurs\obj\Debug\net9.0\GestionUtilisateurs.pdb
+D:\LIPRO\Notes\Supports_C#\GestionUtilisateurs\obj\Debug\net9.0\GestionUtilisateurs.genruntimeconfig.cache
+D:\LIPRO\Notes\Supports_C#\GestionUtilisateurs\obj\Debug\net9.0\ref\GestionUtilisateurs.dll
